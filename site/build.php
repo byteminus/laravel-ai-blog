@@ -372,7 +372,7 @@ $siteHeader = <<<HTML
 HTML;
 
 $siteFooter = '<footer class="foot"><div class="wrap"><span>Laravel AI Blog · SEO blog package for Laravel · MIT license</span>'
-    .'<span><a href="'.$base.'docs/">Docs</a> · <a href="https://packagist.org/packages/'.$package.'">Packagist</a> · For AI assistants: <a href="'.$base.'llms.txt">llms.txt</a> · <a href="'.$base.'llms-full.txt">full docs</a> · By <a href="https://github.com/byteminus">ByteMinus</a></span></div></footer>';
+    .'<span><a href="'.$base.'docs/">Docs</a> · <a href="https://packagist.org/packages/'.$package.'">Packagist</a> · For AI assistants: <a href="'.$base.'llms.txt">llms.txt</a> · <a href="'.$base.'llms-full.txt">full docs</a> · By <a href="https://byteminus.com/">ByteMinus</a></span></div></footer>';
 
 $navHtml = function (string $current) use ($docDefs, $base, $e): string {
     $html = '<nav class="docnav" aria-label="Documentation">';

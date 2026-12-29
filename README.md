@@ -310,6 +310,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) — there's a `good first issue` for most
 
 See [SECURITY.md](SECURITY.md) for how to report a vulnerability privately.
 
+## Who makes it
+
+Built and maintained by [ByteMinus](https://byteminus.com/).
+
 ## License
 
 MIT.
